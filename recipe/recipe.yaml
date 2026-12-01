@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: polylith-cli
-  version: "1.54.0"
+  version: "1.55.1"
 
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/polylith_cli-${{ version }}.tar.gz
-    sha256: 31d28007c5f3a06072b329d74992425e1e6e8ed651bba76af7ebb7728f318cf4
+    sha256: 4b7f5b66a8229e528619a5860869124cb32b9e206a9b3c8575bd6cf7eb2d1da0
   - url: https://raw.githubusercontent.com/DavidVujic/python-polylith/refs/heads/main/LICENSE
     sha256: cb206b34b119d5e0f3ed4634fa8cafa73b0ef64f390772ee2211880e0730c4a7
 
